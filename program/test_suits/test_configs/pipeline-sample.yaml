@@ -1,0 +1,26 @@
+pipelines:
+  - name: sample_pipeline_1
+    datasource:
+      type: promql
+      file_name: promql-sample #Must be yaml
+      config:
+        clients:
+          - sample_client_1
+        export_metrics:
+          - sample_export_metric_1
+        queries:
+          - sample_query_range_1
+        ranges:
+          - sample_range_config_1
+
+  - name: sample_pipeline_2
+    datasource:
+      type: promql
+      file_name: promql-sample
+      config:
+        clients:
+          - sample_client_1
+        export_metrics:
+          - sample_export_metric_2
+        queries:
+          - sample_query_1
